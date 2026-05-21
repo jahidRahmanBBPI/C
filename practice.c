@@ -1,5 +1,14 @@
+/*
+note: #include<>: header file or library file or pre-processor directive.
+stdio.h: Standard input outpu header
+printf(): putput function.
+scanf(): input function.
+main(): it's a function | int: type of main function.
+what is most common library in c.
+*/
 // 1.
 // #include <stdio.h>
+// void main() // alternative way.
 // int main(){
 //     printf("Jahid Rahman");
 //     printf("Hello World!");
